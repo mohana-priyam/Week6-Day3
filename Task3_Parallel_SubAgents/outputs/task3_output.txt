@@ -1,0 +1,29 @@
+TASK 3 - PARALLEL SUB-AGENTS
+
+==================================================
+
+COMPANY RESEARCH SUMMARY
+
+Summary produced with 3/3 sources.
+Company News: ['Company expansion announced', 'New business partnership']
+Products: ['Cloud Platform', 'Analytics Software', 'Automation Tools']
+Leadership: ['CEO: John Smith', 'CTO: David Brown']
+
+COMPANY RESEARCH SUMMARY
+
+Summary produced with 2/3 sources.
+Company News: ['Company expansion announced', 'New business partnership']
+Products: ['Cloud Platform', 'Analytics Software', 'Automation Tools']
+Leadership: Missing
+WARNING: Summary generated with partial information.
+
+
+PERFORMANCE COMPARISON
+
+Sequential: 9.1 seconds
+Parallel: 3.1 seconds
+
+Time saved: 6.0 seconds
+
+Parallel execution is faster because independent agents
+execute concurrently.

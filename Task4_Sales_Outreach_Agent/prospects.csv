@@ -1,0 +1,11 @@
+company,contact_name,email,industry,size
+Acme Technologies,John Smith,john@acme.com,Software,Medium
+Bright Solutions,Sarah Lee,sarah@bright.com,IT Services,Small
+CloudTech,David Kumar,david@cloudtech.com,Cloud Computing,Large
+DataWorks,Anita Rao,anita@dataworks.com,Analytics,Medium
+NextGen Systems,Rahul Shah,rahul@nextgen.com,Technology,Large
+SmartBiz,Emily Rose,emily@smartbiz.com,Consulting,Small
+TechNova,Michael John,michael@technova.com,Software,Medium
+FutureSoft,Priya Kumar,invalid-email,IT Services,Small
+DigitalPro,Arun Raj,arun@digitalpro.com,Digital Marketing,Medium
+InnovateX,Meera Das,meera@innovatex.com,Technology,Large

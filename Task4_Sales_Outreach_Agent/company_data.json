@@ -1,0 +1,58 @@
+
+{
+    "Acme Technologies": {
+        "news": [
+            "Acme announced business expansion",
+            "Acme plans to improve digital operations"
+        ],
+        "products": [
+            "Cloud Platform",
+            "Business Analytics"
+        ],
+        "pain_points": [
+            "Workflow automation",
+            "Operational efficiency",
+            "Customer management"
+        ]
+    },
+    "Bright Solutions": {
+        "news": [
+            "Bright Solutions announced a new service"
+        ],
+        "products": [
+            "IT Support",
+            "Managed Services"
+        ],
+        "pain_points": [
+            "Service scalability",
+            "Customer support"
+        ]
+    },
+    "CloudTech": {
+        "news": [
+            "CloudTech expanded its cloud services"
+        ],
+        "products": [
+            "Cloud Hosting",
+            "Cloud Security"
+        ],
+        "pain_points": [
+            "Cloud cost management",
+            "Security"
+        ]
+    },
+    "DataWorks": {
+        "news": [
+            "DataWorks introduced analytics solutions"
+        ],
+        "products": [
+            "Data Analytics",
+            "Reporting Platform"
+        ],
+        "pain_points": [
+            "Data quality",
+            "Reporting automation"
+        ]
+    }
+}
+

@@ -1,0 +1,6 @@
+Company News Agent: {'news': ['Company expansion announced', 'New business partnership']}
+Products Agent: {'products': ['Cloud Platform', 'Analytics Software', 'Automation Tools']}
+Leadership Agent: {'leadership': ['CEO: John Smith', 'CTO: David Brown']}
+Company News Agent: {'news': ['Company expansion announced', 'New business partnership']}
+Products Agent: {'products': ['Cloud Platform', 'Analytics Software', 'Automation Tools']}
+Leadership Agent FAILED: Leadership information unavailable

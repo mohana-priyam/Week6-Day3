@@ -1,0 +1,16 @@
+TASK 1: ROUTER PATTERN
+==================================================
+'Find news about Acme' -> research | PASS
+'Research latest market trends' -> research | PASS
+'Find competitor background information' -> research | PASS
+'Write a follow-up email' -> writing | PASS
+'Draft a project proposal' -> writing | PASS
+'Proofread this email' -> writing | PASS
+'How many open tickets?' -> data-lookup | PASS
+'Count total customer records' -> data-lookup | PASS
+'Show status of support tickets' -> data-lookup | PASS
+
+Routing accuracy: 9/9 (100%)
+
+Unknown request -> fallback
+Fallback agent: Please clarify your request.
